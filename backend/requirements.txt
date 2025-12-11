@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langgraph
+groq
+chromadb
+trafilatura
+ddgs
+sentence-transformers
+python-dotenv
+aiohttp
+pydantic
+python-multipart
+beautifulsoup4
+lxml_html_clean
